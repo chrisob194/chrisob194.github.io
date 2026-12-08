@@ -11,3 +11,9 @@ Default vocabulary: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-
 ### Domain docs
 
 Single-context: one `GLOSSARY.md` + `docs/adr/` at the repo root. See `docs/agents/domain.md`.
+
+### Article workflow
+
+How an Article goes from issue to Draft, verification, PR and publication. See `docs/agents/article-workflow.md`.
+
+`docs/writing-style.md` is the writing standard for Articles: treat it as a coding-standards source when reviewing an Article.
