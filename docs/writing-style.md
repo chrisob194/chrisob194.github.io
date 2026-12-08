@@ -1,25 +1,26 @@
 # Writing Style
 
-The rules every Article is reviewed against. Article, Draft, Claim and Source are used exactly as defined in `GLOSSARY.md`.
+The rules every Article is reviewed against. Article, Claim and Source are used exactly as defined in `GLOSSARY.md`.
 
 Each rule is phrased so a reviewer can say "violated" or "not violated", and cite it by number (e.g. "violates 2.2").
 
 ## 1. Voice
 
 - **1.1** The author is "I".
-- **1.2** "We" refers only to the author's team. The first use of "we" in an Article is preceded by "my team and I".
+- **1.2** "We" refers only to the author's team, which is introduced as "my team and I" before the first "we" in each Article.
 - **1.3** Guided steps address the reader as "you" ("now you add the index"), never "we".
 
 ## 2. Tone
 
+Humour is welcome and not regulated.
+
 - **2.1** No hype or marketing superlatives ("blazing fast", "game-changer").
 - **2.2** No fillers describing a step: "simply", "just", "obviously", "easy".
 - **2.3** No preambles ("In this article I will…").
-- **2.4** Humour is welcome and not regulated.
 
 ## 3. Language
 
-- **3.1** British English spelling (colour, behaviour), consistent with `GLOSSARY.md`.
+- **3.1** British English (colour, behaviour), consistent with `GLOSSARY.md`.
 
 ## 4. Structure
 
@@ -32,14 +33,14 @@ An Article has no mandated sections (see Article in `GLOSSARY.md`). Within that 
 
 - **5.1** A Claim whose Source has a URL carries an inline link on the sentence stating it.
 - **5.2** For a Claim backed by a reproduction, the version and command appear in the text when the reader needs them to follow along. The full evidence stays in `docs/research/<slug>.md`.
-- **5.3** No "References" section.
+- **5.3** No "References" section (`GLOSSARY.md` lists "Reference" under _Avoid_).
 
 ## 6. Code blocks
 
 - **6.1** Every code block declares its language (` ```python `).
 - **6.2** Shell commands have no prompt (`$`), so they copy cleanly.
 - **6.3** Command output goes in its own ` ```text ` block, separate from the command.
-- **6.4** Code that has been trimmed marks each cut with an explicit `...` comment.
+- **6.4** Trimmed code carries an explicit `...` comment.
 
 ## 7. Titles and headings
 
@@ -49,15 +50,14 @@ An Article has no mandated sections (see Article in `GLOSSARY.md`). Within that 
 
 ## 8. Length
 
-- **8.1** There is no word limit.
-- **8.2** A reviewer may flag any section whose removal would not weaken the thesis.
+There is no word limit. A reviewer may flag any section whose removal would not weaken the thesis.
 
 ## 9. Front matter
 
 - **9.1** Tags are lowercase and hyphenated (`static-sites`).
 - **9.2** `description` is present and is one sentence: it is used for previews and the LinkedIn card.
 
-## 10. Other
+## 10. Images, acronyms and confidentiality
 
 - **10.1** Every image has alt text.
 - **10.2** An acronym is expanded on its first use in the Article.
