@@ -13,7 +13,7 @@ An Article not yet published; it exists only on its own branch until the pull re
 _Avoid_: WIP, unpublished post
 
 **Claim**:
-A statement in an Article about something outside the author that a reader could check, such as an API's behaviour, a version, a number or a quotation. The author's opinions and accounts of their own experience are not Claims.
+A statement in an Article about something outside the author that a reader could check, such as an API's behaviour, a version, a number or a quotation. The author's opinions and accounts of their own experience, including their team's, are not Claims.
 _Avoid_: Fact, assertion
 
 **Source**:
