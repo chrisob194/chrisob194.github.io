@@ -1,0 +1,67 @@
+title: Christian Obetti
+tagline: Problems I hit, and how I solved them.
+description: Problems I hit, and how I solved them.
+url: https://chrisob194.github.io
+baseurl: ""
+theme: jekyll-theme-chirpy
+lang: en
+timezone: Europe/Rome
+
+github: { username: chrisob194 }
+social:
+  name: Christian Obetti
+  links:
+    - https://github.com/chrisob194
+    - https://www.linkedin.com/in/christian-obetti-ba5003330/
+avatar: https://github.com/chrisob194.png
+
+comments:
+  provider: # empty: no comments widget
+
+toc: true
+paginate: 10
+
+kramdown:
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    css_class: highlight
+    span: { line_numbers: false }
+    block: { line_numbers: true, start_line: 1 }
+
+collections:
+  tabs: { output: true, sort_by: order }
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post, comments: true, toc: true, permalink: /posts/:title/ }
+  - scope: { path: _drafts }
+    values: { comments: false }
+  - scope: { path: "", type: tabs }
+    values: { layout: page, permalink: /:title/ }
+
+sass: { style: compressed }
+
+compress_html:
+  clippings: all
+  comments: all
+  endings: all
+  profile: false
+  blanklines: false
+  ignore: { envs: [development] }
+
+exclude:
+  - AGENTS.md
+  - GLOSSARY.md
+  - README.md
+  - docs/
+  - .claude/
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - "*.gem"
+  - "*.gemspec"
+
+jekyll-archives:
+  enabled: [categories, tags]
+  layouts: { category: category, tag: tag }
+  permalinks: { tag: /tags/:name/, category: /categories/:name/ }
